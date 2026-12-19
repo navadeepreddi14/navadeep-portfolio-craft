@@ -1,73 +1,25 @@
-# Welcome to your Lovable project
+# Portfolio Craft · React and TypeScript
 
-## Project info
+A component-based portfolio built with Vite, Tailwind CSS and Framer Motion.
 
-**URL**: https://lovable.dev/projects/036372e8-f276-4e8f-be85-5add1aba7c60
+## Local preview
 
-## How can I edit this code?
-
-There are several ways of editing your application.
-
-**Use Lovable**
-
-Simply visit the [Lovable Project](https://lovable.dev/projects/036372e8-f276-4e8f-be85-5add1aba7c60) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
+With Node.js and npm installed, run these commands from the project root.
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+npm ci
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+Open the URL printed by Vite. Run `npm run lint` and `npm run build` before publishing. Use `npm run preview` to inspect the output.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## Content map
 
-**Use GitHub Codespaces**
+- [Page layout](src/pages/Index.tsx) controls section order.
+- [Introduction](src/components/portfolio/HeroSection.tsx) contains the headline and primary actions.
+- [Projects](src/components/portfolio/ProjectsSection.tsx) defines project cards and their destinations.
+- [Navigation](src/components/portfolio/Navigation.tsx) should match the section IDs.
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+Check keyboard access, mobile navigation and external links when updating project content.
 
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/036372e8-f276-4e8f-be85-5add1aba7c60) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+[Original Lovable workspace](https://lovable.dev/projects/036372e8-f276-4e8f-be85-5add1aba7c60)

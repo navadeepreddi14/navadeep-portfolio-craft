@@ -1,5 +1,5 @@
 import { motion } from "framer-motion"
-import { ArrowDownIcon, DocumentArrowDownIcon, EyeIcon } from "@heroicons/react/24/outline"
+import { ArrowDownIcon, CodeBracketIcon, EyeIcon } from "@heroicons/react/24/outline"
 import { Button } from "../ui/button"
 
 export function HeroSection() {
@@ -17,7 +17,7 @@ export function HeroSection() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
-          className="space-y-8"
+          className="space-y-8 py-24"
         >
           {/* Greeting */}
           <motion.p
@@ -26,7 +26,7 @@ export function HeroSection() {
             transition={{ delay: 0.2, duration: 0.6 }}
             className="text-lg md:text-xl text-muted-foreground"
           >
-            Hi, I'm <span className="font-playfair font-bold text-xl md:text-2xl text-foreground">Navadeep Reddi</span> 👋
+            Hi, I'm <span className="font-playfair font-bold text-xl md:text-2xl text-foreground">Navadeep Kumar Reddi</span> 👋
           </motion.p>
 
           {/* Main heading */}
@@ -36,9 +36,9 @@ export function HeroSection() {
             transition={{ delay: 0.4, duration: 0.8 }}
             className="text-4xl md:text-6xl lg:text-7xl font-bold text-foreground leading-tight"
           >
-            Future{" "}
+            Java{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-portfolio-primary to-portfolio-secondary">
-              Data Analyst
+              Full Stack Developer
             </span>
           </motion.h1>
 
@@ -49,7 +49,7 @@ export function HeroSection() {
             transition={{ delay: 0.6, duration: 0.8 }}
             className="text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto"
           >
-            Data Science Enthusiast | Building meaningful digital experiences
+            I build Spring Boot APIs and React interfaces for everyday tasks, from booking an appointment to finding roadside help.
           </motion.p>
 
           {/* CTA Buttons */}
@@ -62,13 +62,11 @@ export function HeroSection() {
             <Button
               size="lg"
               className="bg-portfolio-primary hover:bg-portfolio-primary/90 text-white px-8 py-3 text-lg"
-              onClick={() => {
-                // TODO: Add resume download functionality
-                console.log("Download resume")
-              }}
+              asChild
             >
-              <DocumentArrowDownIcon className="h-5 w-5 mr-2" />
-              Download Resume
+              <a href="https://github.com/navadeepreddi14">
+                <CodeBracketIcon className="h-5 w-5 mr-2" /> Explore GitHub
+              </a>
             </Button>
             
             <Button
@@ -89,9 +87,9 @@ export function HeroSection() {
             transition={{ delay: 1.2, duration: 0.8 }}
             className="absolute bottom-8 left-1/2 transform -translate-x-1/2"
           >
-            <motion.button
-              animate={{ y: [0, 10, 0] }}
-              transition={{ repeat: Infinity, duration: 2 }}
+            <motion.button aria-label="Read about me"
+              whileHover={{ y: 4 }}
+              transition={{ duration: 0.2 }}
               onClick={() => scrollToSection("about")}
               className="p-2 rounded-full hover:bg-portfolio-primary/10 transition-colors"
             >

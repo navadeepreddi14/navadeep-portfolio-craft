@@ -32,32 +32,26 @@ export function AboutSection() {
               transition={{ duration: 0.8, delay: 0.3 }}
               className="flex justify-center"
             >
-              <div className="rounded-xl overflow-hidden border-4 border-portfolio-primary/20 shadow-xl">
-                <div className="aspect-square w-full max-w-md bg-muted relative overflow-hidden">
-                  {/* Will replace with actual image */}
-                  <div className="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-portfolio-primary/30 to-portfolio-secondary/30">
-                    <span className="text-xl text-foreground/70">Profile Photo</span>
-                  </div>
-                </div>
+              <div className="rounded-xl border border-border bg-card p-8 shadow-sm">
+                <p className="font-mono text-sm text-muted-foreground">A backend question</p>
+                <p className="mt-4 text-2xl font-semibold">What happens if two mechanics accept the same request?</p>
+                <p className="mt-4">In RescueLink, I work on the handoff between a database transaction and the status both mechanics see.</p>
               </div>
             </motion.div>
 
             {/* About Text */}
             <motion.div
-              initial={{ opacity: 0, x: 50 }}
-              whileInView={{ opacity: 1, x: 0 }}
+              initial={{ opacity: 0, y: 12 }}
+              whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.8, delay: 0.5 }}
               className="space-y-6"
             >
               <h3 className="text-2xl font-semibold text-foreground">
-                I'm a B.Tech student passionate about data-driven applications
+                Java development and data science
               </h3>
-              
               <p className="text-muted-foreground">
-                I'm a B.Tech student passionate about building data-driven applications and meaningful 
-                digital experiences. I'm constantly learning and adapting to new technologies, with a 
-                focus on solving real-world problems through code.
+                I graduated in 2026. I enjoy tracing a user action through the controller, service and database, then making the outcome clear in the interface.
               </p>
               
               {/* Education Card */}
