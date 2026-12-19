@@ -1,4 +1,13 @@
-# Welcome to your Lovable project
+![Portfolio Craft — React-based personal portfolio](.github/readme-banner.svg)
+
+![React](https://img.shields.io/badge/React-0891B2?style=for-the-badge&logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-7C3AED?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0284C7?style=for-the-badge&logo=tailwindcss&logoColor=white)
+
+# Portfolio Craft
+
+A React and TypeScript personal portfolio project built with Vite, shadcn/ui and Tailwind CSS.
 
 ## Project info
 
