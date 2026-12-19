@@ -4,28 +4,23 @@ import { Button } from "../ui/button"
 
 const projects = [
   {
-    title: "Loan Approval Prediction",
-    description: "ML-based web app for loan eligibility prediction using Python, Pandas, and Streamlit.",
-    tech: ["Python", "Pandas", "Streamlit", "Machine Learning"],
-    github: "#",
-    demo: "#",
-    image: "/api/placeholder/400/250"
+    title: "RescueLink",
+    description: "Drivers request roadside help and track a mechanic’s progress. The API manages assignment and request expiry.",
+    tech: ["Spring Boot", "React", "WebSocket"],
+    github: "https://github.com/navadeepreddi14/RescueLink",
+    demo: "https://rescuelink-theta.vercel.app/"
   },
   {
-    title: "E-commerce Database System",
-    description: "Normalized database schema for online retail with ERD and advanced SQL queries.",
-    tech: ["MySQL", "Database Design", "SQL"],
-    github: "#",
-    demo: null,
-    image: "/api/placeholder/400/250"
+    title: "CareBridge",
+    description: "Patients book appointments and doctors manage consultations and prescriptions through role-specific views.",
+    tech: ["Servlets", "JSP", "MySQL"],
+    github: "https://github.com/navadeepreddi14/carebridge"
   },
   {
-    title: "Power BI Sales Dashboard",
-    description: "Interactive KPI dashboard for monthly sales analysis and visualization.",
-    tech: ["Power BI", "Excel", "Data Analysis"],
-    github: "#",
-    demo: "#",
-    image: "/api/placeholder/400/250"
+    title: "NexaSphere",
+    description: "A React directory for creating and editing employee records and assigning departments through a Java API.",
+    tech: ["Java", "React", "JPA"],
+    github: "https://github.com/navadeepreddi14/NexaSphere"
   }
 ]
 
@@ -59,8 +54,8 @@ export function ProjectsSection() {
                 transition={{ duration: 0.5, delay: index * 0.1 }}
                 className="bg-card border border-border rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-shadow"
               >
-                <div className="aspect-video bg-muted flex items-center justify-center">
-                  <span className="text-muted-foreground">Project Preview</span>
+                <div className="border-b border-border bg-portfolio-primary/10 px-6 py-4 font-mono text-sm">
+                  0{index + 1} / {["Roadside assistance", "Healthcare", "Employee directory"][index]}
                 </div>
                 
                 <div className="p-6">
@@ -84,7 +79,7 @@ export function ProjectsSection() {
                   
                   <div className="flex gap-2">
                     <Button variant="outline" size="sm" asChild>
-                      <a href={project.github} target="_blank" rel="noopener noreferrer">
+                      <a href={project.github} aria-label={project.title + " source code"} target="_blank" rel="noopener noreferrer">
                         <CodeBracketIcon className="h-4 w-4 mr-1" />
                         Code
                       </a>
